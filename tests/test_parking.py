@@ -7,7 +7,7 @@ def test_a_short_stop_is_free():
 
 
 def test_a_started_hour_is_paid():
-    assert fee(135) == 999
+    assert fee(135) == 18
 
 
 def test_a_day_has_its_price():
